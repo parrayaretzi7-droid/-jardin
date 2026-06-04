@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head> <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+     <link rel="stylesheet" href="./jardin.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Paz, BCS - Destino Turístico</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Nota: Reemplazar YOUR_API_KEY con una clave de API de Google Maps válida -->
+    <script src="https://maps.googleapis.com/maps/api/js?callback=initMap" async defer></script> 
+</head>
+<body>
+    <!-- Encabezado con navegación -->
+    <header>
+        <div class="logo">
+            <h1 style="margin: 0; color: white;">Jardin Botanico</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#acerca-de">Conócenos</a></li>
+                <li><a href="#atracciones">Cactus</a></li>
+                <li><a href="#actividades">Flores</a></li>
+                <li><a href="#gastronomia">Árboles</a></li>
+                
+                <li><a href="#hospedaje">Mapa Interactivo</a></li>
+                  <!-- no poner mientras 
+                <li><a href="#mapa">Mapa Interactivo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                -->
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner principal -->
+    <section id="inicio" class="banner" style="background-image: url(images.jpg);">
+        <h1>Conóce nuestro jardin botanico</h1>
+        <p>Descubre la belleza y diversidad de las plantas nativas de nuestro estado en el corazón de La Paz. Un espacio educativo donde la naturaleza y el aprendizaje se unen en el Colegio de Bachilleres Plantel 01.</p>
+    </section>
+
+    <!-- Acerca de La Paz -->
+    <section id="acerca-de" class="about">
+        <h2>Conócenos</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>El Jardín Botánico del Cobach 01 es un proyecto educativo dedicado al conocimiento, conservación y estudio de la flora nativa de Baja California Sur. Nuestro jardín alberga más de 30 especies de plantas del desierto, incluyendo diversas especies representativas de la región.</p>
+                <p>El jardín funciona como un espacio de aprendizaje para estudiantes y visitantes, donde se realizan actividades educativas y talleres enfocados en la conciencia ambiental, el cuidado de la biodiversidad y el respeto por la naturaleza.</p>
+                </div>
+            <div class="about-image">
+                <img src="./WhatsApp Image 2025-05-19 at 6.12.51 PM.jpeg" alt="Vista aérea de La Paz">
+            </div>
+        </div>
+    </section>
+
+    <!-- Atracciones turísticas -->
+    <section id="atracciones" class="attractions">
+        <h2>Cactus</h2>
+        <div class="attractions-grid">
+            <div class="attraction-card">
+                <img src="./cardon2.webp" alt="Playa Balandra">
+                <h3>Cardon</h3>
+                <p>
+                    El cardón es el cactus más grande del mundo, endémico de la península de Baja California Sur.</p>
+            </div>
+            <div class="attraction-card">
+                <img src="./nopal1.webp" alt="Malecón de La Paz">
+                <h3>Nopal</h3>
+                <p>Es una planta cactácea arbustiva perenne nativa del semidesierto de México, caracterizada por sus tallos planos y carnosos en forma de raqueta</p>
+            </div>
+            <div class="attraction-card">
+                <img src="./biznaga2.webp" alt="Isla Espíritu Santo">
+                <h3>Biznaga</h3>
+                <p>Es un género de cactus globulares endémicos de México, famosos por su longevidad y por su fruto (el cabuche) utilizado en la gastronomía nacional. </p>
+            </div>
+            <!--ilera
+            <div class="attraction-card">
+                <img src="./catedral.jpg">
+                <h3>Catedral de Nuestra Señora de La Paz</h3>
+                <p>Hermoso templo construido en 1861 con una arquitectura única y un importante valor histórico para la ciudad.</p>
+            </div>
+             -->
+        </div>
+    </section>
+
+    <!-- Actividades -->
+    <section id="actividades" class="activities">
+        <h2>Flores</h2>
+        <div class="activities-grid">
+            <div class="activity-card">
+                <img src="./bugambilia b.jpg" alt="Nado con tiburón ballena">
+                <h3>Bugambilia Blanca</h3>
+                <p>Es una planta trepadora semiperennifolia altamente valorada en la jardinería por su abundante floración y el toque de elegancia, luz y amplitud que aporta a fachadas, muros y pérgolas.</p>
+            </div>
+            <div class="activity-card">
+                <img src="./flor desierto.webp" alt="Snorkel y buceo">
+                <h3>Flor del desierto</h3>
+                <p>Es una planta sumamente resistente que simboliza la fortaleza, ideal para climas cálidos y exteriores</p>
+            </div>
+            <div class="activity-card">
+                <img src="./bugambilia R.png" alt="Kayak">
+                <h3>Bugambilia Rosa</h3>
+                <p>es una de las plantas trepadoras más populares y vistosas para decorar jardines, fachadas y terrazas gracias a sus llamativos colores.</p>
+            </div>
+            <!--ilera2
+            <div class="activity-card">
+                <img src="./laguna-san-ignacio-1024x683.jpg" alt="Avistamiento de ballenas">
+                <h3>Avistamiento de Ballenas</h3>
+                <p>De enero a marzo, observa ballenas grises y jorobadas durante su migración anual a las cálidas aguas del Mar de Cortés.</p>
+            </div>
+            -->
+        </div>
+    </section>
+
+    <!-- Gastronomía -->
+    <section id="gastronomia" class="food">
+        <h2>Arboles</h2>
+        <div class="food-grid">
+            <div class="food-card">
+                <img src="./copal.webp" alt="Almeja Chocolata">
+                <h3>Copal Blanco</h3>
+                <p>El copal blanco es un árbol pequeño a mediano conocido por su aromática resina que se ha utilizado en ceremonias religiosas y medicinales desde la época prehispánica</p>
+            </div>
+            <div class="food-card">
+                <img src="./jojoba.jpg" alt="Tacos de Pescado">
+                <h3>Jojoba</h3>
+                <p> Es un arbusto leñoso y perennifolio de color verde grisáceo</p>
+            </div>
+            <div class="food-card">
+                <img src="./mezqui.jpg" alt="Mariscos Frescos">
+                <h3>Mezquite</h3>
+                <p>Es considerado el "árbol de la vida" del desierto sudcaliforniano debido a su extraordinaria resistencia y a los múltiples beneficios ecológicos y medicinales que aporta a la región</p>
+            </div>
+              <!--ILERA3
+            <div class="food-card">
+                <img src="./machaca.jpg" alt="Machaca">
+                <h3>Machaca</h3>
+                <p>Plato tradicional de carne seca deshebrada, típico de la región norte de México, servido con huevos o en burritos.</p>
+            </div>
+            -->
+        </div>
+    </section>
+
+    <!-- Hospedaje 
+    <section id="hospedaje" class="accommodation">
+        <h2>Hospedaje</h2>
+        <div class="accommodation-grid">
+            <div class="accommodation-card">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Hoteles de Lujo">
+                <h3>Hoteles de Lujo</h3>
+                <p>Resorts frente al mar con todas las comodidades, spas, piscinas infinitas y vistas espectaculares.</p>
+            </div>
+            <div class="accommodation-card">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Hoteles Boutique">
+                <h3>Hoteles Boutique</h3>
+                <p>Alojamientos con encanto y atención personalizada, perfectos para una experiencia auténtica.</p>
+            </div>
+            <div class="accommodation-card">
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Apartamentos y Casas">
+                <h3>Apartamentos y Casas</h3>
+                <p>Opciones para familias o grupos que buscan más espacio y la posibilidad de cocinar.</p>
+            </div>
+            <div class="accommodation-card">
+                <img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Hostales">
+                <h3>Hostales</h3>
+                <p>Alternativas económicas para viajeros con presupuesto limitado, ideales para conocer a otros viajeros.</p>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Mapa Interactivo -->
+    <section id="mapa" class="map-section">
+        <h2>Mapa Interactivo</h2>
+        <div class="map-container">
+            <div id="map"></div>
+            <div class="map-filters">
+                <!-- Los filtros se generarán dinámicamente con JavaScript -->
+            </div>
+            <p class="map-note" style="text-align: center; margin-top: 1rem; font-size: 0.9rem; color: #6c757d;">
+                Nota: Para utilizar el mapa interactivo completo, se requiere una clave de API de Google Maps válida.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Información práctica 
+    <section id="info-practica" class="practical-info">
+        <h2>Información Práctica</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Clima</h3>
+                <p>La Paz tiene un clima desértico cálido con temperaturas promedio de 24-35°C en verano y 15-25°C en invierno. La mejor época para visitar es de noviembre a mayo.</p>
+            </div>
+            <div class="info-card">
+                <h3>Cómo Llegar</h3>
+                <p>El Aeropuerto Internacional de La Paz (LAP) recibe vuelos nacionales. También puedes llegar en ferry desde Topolobampo o Mazatlán, o por carretera desde Los Cabos (2 horas).</p>
+            </div>
+            <div class="info-card">
+                <h3>Transporte Local</h3>
+                <p>Taxis, autobuses locales y servicios de renta de autos están disponibles. El centro de la ciudad es fácil de recorrer a pie.</p>
+            </div>
+            <div class="info-card">
+                <h3>Consejos de Seguridad</h3>
+                <p>La Paz es considerada una de las ciudades más seguras de México. Como en cualquier destino, mantén precauciones básicas con tus pertenencias.</p>
+            </div>
+        </div>-->
+    </section>
+
+    <!-- Pie de página -->
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>Sitio Web: https://www.cobachbcs.edu.mx/</p>
+                <p>Teléfono: +52 612 121 1801</p>
+                <p>Dirección: Calle Sierra de las Vírgenes y Calle Bordo de Contención SN, 8 de Octubre 2da Secc, 23085 La Paz, B.C.S.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Redes Sociales</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                   
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Útiles</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Gobierno de BCS</a></li>
+                    <li><a href="#">Emergencias</a></li>
+                    <li><a href="#">Mapa del Sitio</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 La Paz Turismo - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="map.js"></script>
+</body>
+</html>
